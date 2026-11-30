@@ -221,3 +221,24 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# PeerFerry local runtime state and secrets
+/target/
+/.peerferry/
+/local-state/
+/inbox/
+/outbox/
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+*.pem
+*.key
+.env.*
+!.env.example
+
+# OS-generated files
+.DS_Store
+Thumbs.db
