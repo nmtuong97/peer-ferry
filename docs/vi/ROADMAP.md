@@ -8,9 +8,9 @@
 | --- | --- | --- |
 | M0 — Nền tảng | MIT, tài liệu song ngữ, chính sách đóng góp và bảo mật, tổng quan dự án | Đã khởi tạo |
 | M1 — Kiểm chứng transport | Ghép đôi macOS/Windows thực tế, gửi nhận đồng thời, ACK, thử lỗi và khởi động lại | Dự kiến |
-| M2 — Messaging MVP | Danh tính Node, hàng đợi bền vững, xác thực thông điệp, MCP và CLI cục bộ | Dự kiến |
-| M3 — Delegation MVP | Worker Codex bật chủ động, nhiệm vụ giới hạn, kết quả tương ứng, ngân sách và ngữ nghĩa hủy | Dự kiến |
-| M4 — Phân phối | CI đa nền tảng, gói có thể tái lập, cài đặt, chẩn đoán và quản lý dịch vụ | Dự kiến |
+| M2 — Messaging MVP | Danh tính Node, hàng đợi bền vững, xác thực thông điệp, MCP và CLI cục bộ | Đã có code ứng viên; chờ kiểm chứng |
+| M3 — Delegation MVP | Worker Codex bật chủ động, nhiệm vụ read-only, kết quả và ngân sách | Đã có code ứng viên; chờ kiểm chứng thiết bị; hoãn hủy |
+| M4 — Phân phối | CI đa nền tảng, cài từ source, chẩn đoán và artifact native | Đã cấu hình CI; hoãn cài dịch vụ và release |
 | Sau đó | Transport, runtime, nền tảng, artifact bổ sung và desktop UI tùy chọn | Thăm dò |
 
 ## Điều kiện nghiệm thu

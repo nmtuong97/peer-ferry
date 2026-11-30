@@ -10,7 +10,11 @@ PeerFerry là dự án mã nguồn mở đang ở giai đoạn đầu, hướng 
 
 ## Trạng thái dự án
 
-**Pre-alpha / khởi tạo.** Repository chưa phát hành runtime, MCP Server có thể cài đặt hoặc giao thức ổn định. Những khả năng dưới đây là mục tiêu thiết kế, chưa phải tính năng hiện có.
+**Pre-alpha / bản ứng viên Technical MVP.** Đã triển khai mã Rust, MCP STDIO, adapter LocalSend, giao tiếp SQLite và worker Codex bật chủ động. Chưa có bản ổn định hoặc xác nhận kiểm chứng thành công trên Mac–Windows thật. Xem [CI](https://github.com/nmtuong97/peer-ferry/actions) và [kịch bản kiểm thử thiết bị](docs/vi/DEVICE_TEST.md).
+
+## Bắt đầu
+
+Cài Rust stable, LocalSend CLI chính thức v1.19.0 và Codex CLI native. Build từ source bằng `cargo install --path .`. Đọc [hướng dẫn cài đặt](docs/vi/QUICKSTART.md) để cấu hình hai máy, ghép đôi danh tính LocalSend, chạy receiver/daemon và đăng ký MCP. Đọc [kiến trúc và threat model](docs/vi/ARCHITECTURE.md) trước khi bật tác vụ từ xa.
 
 ## Mục tiêu ban đầu
 

@@ -23,7 +23,7 @@ Developers with a macOS and a Windows machine on the same local network, running
 
 Proposed tools: `peer_info`, `send_message`, `list_messages`, `delegate_task`, `get_task_status`, `get_task_result`, and `cancel_task` (only when cancellation is supported). Tool names and contracts are not stable yet.
 
-The MVP must demonstrate both directions of delivery, a correlated acknowledgment, deduplication across restarts, an offline/reconnect scenario, and an explicitly enabled read-only Codex task returning a result. Transport success does not prove task success. Results must distinguish queued, delivered, running, succeeded, failed and unknown states.
+Implementation candidate v0.1.0 uses Rust modules in a single crate, XChaCha20-Poly1305 envelopes, SQLite, LocalSend CLI and STDIO MCP. Cancellation is deferred; `peerferry recover` marks interrupted tasks unknown. The MVP must demonstrate both directions of delivery, a correlated acknowledgment, deduplication across restarts, an offline/reconnect scenario, and an explicitly enabled read-only Codex task returning a result. Transport success does not prove task success. Results must distinguish queued, delivered, running, succeeded, failed and unknown states.
 
 ## Security boundaries
 

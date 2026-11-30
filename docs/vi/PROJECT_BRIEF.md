@@ -23,7 +23,7 @@ Lập trình viên có một máy macOS và một máy Windows cùng mạng nộ
 
 Công cụ dự kiến: `peer_info`, `send_message`, `list_messages`, `delegate_task`, `get_task_status`, `get_task_result` và `cancel_task` (chỉ khi hỗ trợ hủy). Tên và contract chưa ổn định.
 
-MVP phải chứng minh truyền hai chiều, ACK tương ứng, chống xử lý trùng qua khởi động lại, kịch bản offline/kết nối lại và tác vụ Codex read-only được bật rõ ràng có thể trả kết quả. Truyền thành công không đồng nghĩa xử lý nhiệm vụ thành công. Phân biệt trạng thái đang xếp hàng, đã giao, đang chạy, thành công, thất bại và chưa rõ.
+Bản ứng viên v0.1.0 sử dụng các module Rust trong một crate, envelope XChaCha20-Poly1305, SQLite, LocalSend CLI và MCP STDIO. Chưa hỗ trợ hủy; `peerferry recover` đánh dấu tác vụ gián đoạn là chưa rõ kết quả. MVP phải chứng minh truyền hai chiều, ACK tương ứng, chống xử lý trùng qua khởi động lại, kịch bản offline/kết nối lại và tác vụ Codex read-only được bật rõ ràng có thể trả kết quả. Truyền thành công không đồng nghĩa xử lý nhiệm vụ thành công. Phân biệt trạng thái đang xếp hàng, đã giao, đang chạy, thành công, thất bại và chưa rõ.
 
 ## Ranh giới bảo mật
 
