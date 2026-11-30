@@ -24,6 +24,19 @@ peerferry --version
 
 Sau khi merge, dùng main hoặc commit đã review thay cho nhánh feature. Đảm bảo thư mục Cargo bin thuộc PATH; mở terminal mới nếu cần.
 
+### Script hỗ trợ theo hệ điều hành (tùy chọn)
+
+Chạy trong repository đã checkout, sau khi cài Rust và dependency ở trên:
+
+| Thao tác | macOS (Terminal) | Windows (PowerShell) |
+| --- | --- | --- |
+| Test và cài binary native | `bash scripts/macos.sh build` | `.\scripts\windows.ps1 -Action build` |
+| Khởi tạo node (một lần, nhập shared secret) | `bash scripts/macos.sh init` | `.\scripts\windows.ps1 -Action init` |
+| Đăng ký MCP cấp người dùng | `bash scripts/macos.sh register` | `.\scripts\windows.ps1 -Action register` |
+| Gửi một message kiểm tra và chờ ACK xác thực | `bash scripts/macos.sh ping 180` | `.\scripts\windows.ps1 -Action ping -TimeoutSeconds 180` |
+
+Script không cài phần mềm bên thứ ba hay bật thực thi từ xa. Windows có thể truyền đường dẫn EXE native bằng `-LocalSendPath` và `-CodexPath`. macOS dùng `PEERFERRY_LOCALSEND` và `PEERFERRY_CODEX` cho đường dẫn tùy chỉnh. Cả hai nhận `PEERFERRY_BIN` để chọn binary đã tải. Build cài vào thư mục Cargo bin, không cần sudo. Tạo khóa dùng chung riêng tư trước init; không init hai lần. Chỉ ping khi đã chạy receiver/daemon hai bên, thực hiện pairing lần đầu theo hướng dẫn bên dưới. Hết thời gian là **chưa kiểm chứng**, không tự gửi lại. Xem [scripts/](../../scripts/).
+
 ## 2. Cấu hình ghép đôi
 
 Trên Mac tạo secret:

@@ -24,6 +24,19 @@ peerferry --version
 
 After merge, use main or the reviewed commit instead of the feature branch. Cargo bin directory must be on PATH. Restart your terminal if necessary.
 
+### Platform helpers (optional)
+
+Run from the checked-out repository, after installing Rust and the dependencies above:
+
+| Action | macOS (Terminal) | Windows (PowerShell) |
+| --- | --- | --- |
+| Test and install native binary | `bash scripts/macos.sh build` | `.\scripts\windows.ps1 -Action build` |
+| Initialize node (one time, shared secret prompt) | `bash scripts/macos.sh init` | `.\scripts\windows.ps1 -Action init` |
+| Register user MCP | `bash scripts/macos.sh register` | `.\scripts\windows.ps1 -Action register` |
+| Send one test message and poll authenticated ACK | `bash scripts/macos.sh ping 180` | `.\scripts\windows.ps1 -Action ping -TimeoutSeconds 180` |
+
+The helpers do not install third-party software or enable remote execution. On Windows use the native EXE paths with `-LocalSendPath` and `-CodexPath` if necessary. On macOS use `PEERFERRY_LOCALSEND` and `PEERFERRY_CODEX` for custom executable paths. Both accept `PEERFERRY_BIN` to select an already downloaded binary. The build action installs into the Cargo bin directory; no sudo is required. Generate the shared secret privately before init. Do not initialize twice. Run ping only after starting both receivers and daemons, and pair on the first transfer as described below. Timeout is **not verified**, not a reason to resubmit. The helpers are also in [scripts/](../scripts/).
+
 ## 2. Pair configuration
 
 Generate a secret on Mac:
