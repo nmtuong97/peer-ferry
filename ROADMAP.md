@@ -8,9 +8,9 @@ This is a proposed sequence, not a release-date commitment.
 | --- | --- | --- |
 | M0 — Foundation | MIT, bilingual documentation, contribution and security policies, project brief | Initialized |
 | M1 — Transport spike | Real macOS/Windows pairing, concurrent send/receive, ACK, failure and restart tests | Planned |
-| M2 — Messaging MVP | Node identity, durable queue, authenticated messages, MCP tools and local CLI | Planned |
-| M3 — Delegation MVP | Opt-in Codex worker, constrained tasks, correlated results, budgets and cancellation semantics | Planned |
-| M4 — Distribution | Cross-platform CI, reproducible packages, installation, diagnostics and service management | Planned |
+| M2 — Messaging MVP | Node identity, durable queue, authenticated messages, MCP tools and local CLI | Implemented candidate; validation pending |
+| M3 — Delegation MVP | Opt-in Codex worker, read-only tasks, correlated results and budgets | Implemented candidate; device validation pending; cancellation deferred |
+| M4 — Distribution | Cross-platform CI, source installation, diagnostics and native build artifacts | CI configured; service installation and releases deferred |
 | Later | Additional transports, runtimes, platforms, artifacts and optional desktop UI | Exploratory |
 
 ## Acceptance gates

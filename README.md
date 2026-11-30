@@ -10,7 +10,11 @@ PeerFerry is an early-stage, open-source project for connecting AI agents across
 
 ## Project status
 
-**Pre-alpha / initialization.** No installable runtime, MCP server or stable protocol has been released in this repository. The capabilities below are design goals, not existing features.
+**Pre-alpha / technical MVP candidate.** Rust source, STDIO MCP, LocalSend adapter, SQLite messaging and opt-in Codex worker are implemented. No stable release or successful physical macOS–Windows validation is claimed. Check [CI](https://github.com/nmtuong97/peer-ferry/actions) and follow the [device validation plan](docs/DEVICE_TEST.md).
+
+## Getting started
+
+Install Rust stable, official LocalSend CLI v1.19.0 and native Codex CLI. Build from source with `cargo install --path .`. Follow the [setup guide](docs/QUICKSTART.md) to configure both peers, pair their LocalSend identities, run the receiver and daemon, and register MCP. Read the [architecture and threat model](docs/ARCHITECTURE.md) before enabling remote tasks.
 
 ## Initial goals
 

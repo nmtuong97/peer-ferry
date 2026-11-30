@@ -11,7 +11,7 @@ Cảm ơn bạn đã tham gia phát triển PeerFerry. Issue và pull request b�
 5. Cập nhật tài liệu cả hai ngôn ngữ trong cùng PR khi hành vi thay đổi. Tuân thủ [hướng dẫn dịch thuật](../TRANSLATIONS.md).
 6. Mở PR theo mẫu, ghi giới hạn và phản hồi review.
 
-Chưa có lệnh build/test runtime. Khi bổ sung runtime, PR phải ghi rõ toolchain và lệnh kiểm tra thực tế. Dùng dữ liệu giả lập; không đưa khóa, thông tin xác thực, trạng thái cục bộ và artifact riêng tư vào Git.
+Dùng Rust stable và chạy `cargo build --all-targets`, `cargo test --all-targets`, `cargo clippy --all-targets`. CI chạy Linux, macOS và Windows. Test tích hợp dùng transport/runtime giả lập; kiểm thử thiết bị thật tách riêng tại [DEVICE_TEST.md](DEVICE_TEST.md). Dùng dữ liệu giả lập; không đưa khóa, thông tin xác thực, trạng thái cục bộ và artifact riêng tư vào Git.
 
 Khi gửi đóng góp, bạn xác nhận có quyền cung cấp nội dung đó theo [giấy phép MIT](../../LICENSE) của dự án. Xác định mã và dependency bên thứ ba, giữ thông báo bản quyền và tuân thủ điều khoản tương ứng. Chào đón đóng góp có AI hỗ trợ, nhưng người đóng góp vẫn chịu trách nhiệm về tính đúng đắn, bảo mật và giấy phép.
 
